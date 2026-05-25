@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Core Java Practice
 
 This repository contains Java programs created while learning and practicing Core Java concepts.
@@ -51,3 +52,4 @@ java FileName
 - VS Code
 - Git
 - GitHub
+
