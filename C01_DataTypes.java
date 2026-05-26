@@ -1,4 +1,4 @@
-public class DataTypes{
+public class C01_DataTypes{
     public static void main(String args[])
     {
         int num1=10;

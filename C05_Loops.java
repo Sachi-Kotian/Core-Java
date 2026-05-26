@@ -1,4 +1,4 @@
-public class Loops {
+public class C05_Loops {
     public static void main(String args[])
     {
         //For loop

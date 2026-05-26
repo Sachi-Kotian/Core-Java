@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class PrimeNoFunction {
+public class C07_PrimeNoFunction {
 
     public static int prime(int n)
     {

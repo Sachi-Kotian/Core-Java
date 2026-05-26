@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class FactorialFunction {
+public class C06_FactorialFunction {
 
     public static int factorial(int n)
     {

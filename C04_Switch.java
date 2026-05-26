@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Switch {
+public class C04_Switch{
     public static void main(String args[])
     {
         Scanner sc=new Scanner(System.in);

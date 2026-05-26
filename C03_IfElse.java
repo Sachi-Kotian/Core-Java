@@ -1,4 +1,4 @@
-public class IfElse {
+public class C03_IfElse {
     public static void main(String args[])
     {
         int a=10;

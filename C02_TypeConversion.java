@@ -1,4 +1,4 @@
-public class TypeConversion{
+public class C02_TypeConversion{
     public static void main(String args[])
 
         {
